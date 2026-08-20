@@ -1,0 +1,6 @@
+{
+  "name": "StreamVal - Streamer Campaign ROI & Media Valuation Engine",
+  "description": "Standardized streamer campaign efficiency calculator with formulaic reach projections, CPM benchmarks, cost per engaged viewer metrics, and green/yellow/red fair market ROI indicators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
